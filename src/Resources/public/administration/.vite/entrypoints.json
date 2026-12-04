@@ -1,0 +1,25 @@
+{
+  "base": "/bundles/actorderliststatecolors/administration/",
+  "entryPoints": {
+    "act-order-list-state-colors": {
+      "css": [
+        "/bundles/actorderliststatecolors/administration/assets/act-order-list-state-colors-BWe4r_BD.css"
+      ],
+      "dynamic": [],
+      "js": [
+        "/bundles/actorderliststatecolors/administration/assets/act-order-list-state-colors-D5ei7vJ4.js"
+      ],
+      "legacy": false,
+      "preload": []
+    }
+  },
+  "legacy": false,
+  "metadatas": {},
+  "version": [
+    "7.1.0",
+    7,
+    1,
+    0
+  ],
+  "viteServer": null
+}

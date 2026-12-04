@@ -1,0 +1,50 @@
+{# Core slot markup kept as is; only the tint class is added. #}
+{% block sw_order_list_grid_columns_state %}
+<template #column-stateMachineState.name="{ item }">
+    <div
+        class="sw-order-list__state"
+        :class="actStateTintClass('order.state', item.stateMachineState?.technicalName)"
+    >
+        <sw-color-badge
+            :color="getVariantFromOrderState(item)"
+            rounded
+        />
+
+        {{ item.stateMachineState.translated.name }}
+    </div>
+</template>
+{% endblock %}
+
+{% block sw_order_list_grid_columns_transaction_state %}
+<template #column-primaryOrderTransaction.stateMachineState.name="{ item }">
+    <div
+        v-if="getTransactionState(item)"
+        class="sw-order-list__state"
+        :class="actStateTintClass('order_transaction.state', getTransactionState(item)?.technicalName)"
+    >
+        <sw-color-badge
+            :color="getVariantFromPaymentState(item)"
+            rounded
+        />
+
+        {{ getTransactionState(item).translated.name }}
+    </div>
+</template>
+{% endblock %}
+
+{% block sw_order_list_grid_columns_delivery_state %}
+<template #column-primaryOrderDelivery.stateMachineState.name="{ item }">
+    <div
+        v-if="getDeliveryState(item)"
+        class="sw-order-list__state"
+        :class="actStateTintClass('order_delivery.state', getDeliveryState(item)?.technicalName)"
+    >
+        <sw-color-badge
+            :color="getVariantFromDeliveryState(item)"
+            rounded
+        />
+
+        {{ getDeliveryState(item).translated.name }}
+    </div>
+</template>
+{% endblock %}

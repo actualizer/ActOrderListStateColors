@@ -1,0 +1,48 @@
+{
+    "name": "actualizer/order-list-state-colors",
+    "description": "Coloured state cells in the order overview",
+    "version": "1.0.0",
+    "type": "shopware-platform-plugin",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Actualize",
+            "email": "plugin@actualize.de",
+            "homepage": "https://actualize.de",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "shopware/core": ">=6.7 <6.8",
+        "shopware/administration": ">=6.7 <6.8",
+        "php": ">=8.4"
+    },
+    "extra": {
+        "shopware-plugin-class": "Act\\OrderListStateColors\\ActOrderListStateColors",
+        "label": {
+            "de-DE": "Actualize: Farbige Status in der Bestellübersicht",
+            "en-GB": "Actualize: Coloured States in Order Overview"
+        },
+        "description": {
+            "de-DE": "Hinterlegt Bestell-, Zahlungs- und Lieferstatus in der Bestellübersicht mit einem hellen Hintergrund in der Statusfarbe von Shopware. So fallen offene Vorgänge sofort ins Auge.",
+            "en-GB": "Gives the order, payment and delivery state cells in the order overview a light background in Shopware's own state colour, so open or problematic orders stand out at a glance."
+        },
+        "manufacturerLink": {
+            "de-DE": "https://actualize.de",
+            "en-GB": "https://actualize.de"
+        },
+        "supportLink": {
+            "de-DE": "https://github.com/actualizer/ActOrderListStateColors/issues",
+            "en-GB": "https://github.com/actualizer/ActOrderListStateColors/issues"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Act\\OrderListStateColors\\": "src/"
+        }
+    },
+    "scripts": {
+        "format": "docker run --rm -v $(pwd):/ext shopware/shopware-cli:latest extension format /ext",
+        "check": "docker run --rm -v $(pwd):/ext shopware/shopware-cli:latest extension validate /ext"
+    }
+}

@@ -1,0 +1,19 @@
+// Same colour tokens as the colorCode of stateStyleDataProviderService, keyed by its meteorVariant.
+$act-order-list-state-colors: (
+    neutral: var(--color-icon-secondary-default),
+    info: var(--color-icon-brand-default),
+    positive: var(--color-icon-positive-default),
+    attention: var(--color-icon-attention-default),
+    critical: var(--color-icon-critical-default),
+);
+
+.sw-order-list .sw-data-grid__body .sw-data-grid__cell {
+    @each $variant, $color in $act-order-list-state-colors {
+        &:has(.act-order-list-state-colors--#{$variant}) {
+            // A layer above background-color, so zebra, hover and selection still show through.
+            $tint: color-mix(in srgb, #{$color} 14%, transparent);
+
+            background-image: linear-gradient($tint, $tint);
+        }
+    }
+}

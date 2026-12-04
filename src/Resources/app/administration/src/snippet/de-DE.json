@@ -1,0 +1,18 @@
+{
+    "act-order-list-state-colors": {
+        "settings": {
+            "info": {
+                "howTo": {
+                    "title": "So funktioniert's",
+                    "item1": "Das Plugin braucht keine Einstellungen. Nach der Aktivierung erhalten die Spalten <strong>Bestellstatus</strong>, <strong>Zahlungsstatus</strong> und <strong>Lieferstatus</strong> unter <strong>Bestellungen &gt; Übersicht</strong> einen hellen Hintergrund.",
+                    "item2": "Die Farbe ist die, die Shopware schon für den Punkt vor dem Status verwendet: grau für offen, blau für in Bearbeitung, grün für erledigt, orange für teilweise oder erinnert, rot für storniert oder fehlgeschlagen.",
+                    "item3": "Punkt und Statusname bleiben erhalten. Der Status ist also auch ohne Farbunterscheidung lesbar.",
+                    "item4": "Eingefärbt wird nur die Bestellübersicht. Die Bestelldetailseite und der Dialog für die Massenbearbeitung bleiben unverändert."
+                },
+                "openOrderListLink": "Zur Bestellübersicht",
+                "description": "Färbt Bestell-, Zahlungs- und Lieferstatus in der Bestellübersicht ein.",
+                "issues": "Probleme oder Feature-Wünsche?"
+            }
+        }
+    }
+}

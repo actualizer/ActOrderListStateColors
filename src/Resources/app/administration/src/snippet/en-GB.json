@@ -1,0 +1,18 @@
+{
+    "act-order-list-state-colors": {
+        "settings": {
+            "info": {
+                "howTo": {
+                    "title": "How it works",
+                    "item1": "The plugin needs no configuration. After activation the columns <strong>Order status</strong>, <strong>Payment status</strong> and <strong>Delivery status</strong> in <strong>Orders &gt; Overview</strong> get a light background.",
+                    "item2": "The colour is the one Shopware already uses for the dot in front of the state: grey for open, blue for in progress, green for done, orange for partial or reminded, red for cancelled or failed.",
+                    "item3": "The dot and the state name stay, so the state can still be read without telling the colours apart.",
+                    "item4": "Only the order overview is coloured. The order detail page and the bulk edit dialog stay unchanged."
+                },
+                "openOrderListLink": "Open the order overview",
+                "description": "Colours the order, payment and delivery state cells in the order overview.",
+                "issues": "Problems or feature requests?"
+            }
+        }
+    }
+}
